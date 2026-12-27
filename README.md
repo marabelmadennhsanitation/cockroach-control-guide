@@ -39,3 +39,9 @@ Keep food protected and fix moisture sources first. Record sightings by room and
 [English cockroach inspection](https://maribsanitation.wordpress.com/en/cockroach-control/)
 
 [المكتبة الأم للمكافحة](https://github.com/marabelmadennhsanitation/pest-control-services) · هذه إرشادات توعوية، ليست تشخيصاً أو ضماناً للتغطية الفورية؛ تُراجع منطقة العقار وملاءمة العمل والموافقات قبل التنفيذ. لا تُنشر بيانات العملاء في Issues.
+
+
+## مواد توعوية مرتبطة | Related educational posts
+
+- [Reddit — لماذا تعود الصراصير إلى المطبخ رغم التنظيف؟](https://www.reddit.com/r/u_maribsanitation1/comments/1yudg83/)
+- [Instagram — تحديد أماكن ظهور الصراصير في مطاعم دبي بعد الإغلاق](https://www.instagram.com/p/DgWODkuKjWM/)
