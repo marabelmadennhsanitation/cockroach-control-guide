@@ -45,3 +45,11 @@ Keep food protected and fix moisture sources first. Record sightings by room and
 
 - [Reddit — لماذا تعود الصراصير إلى المطبخ رغم التنظيف؟](https://www.reddit.com/r/u_maribsanitation1/comments/1yudg83/)
 - [Instagram — تحديد أماكن ظهور الصراصير في مطاعم دبي بعد الإغلاق](https://www.instagram.com/p/DgWODkuKjWM/)
+
+
+## منشورات إضافية حسب الخدمة | Published educational posts
+
+روابط مباشرة إلى مواد مأرب المدينة المنشورة؛ لا تعد تشخيصًا أو دليلًا على تنفيذ أعمال بعقار بعينه.
+
+- [Instagram — رطوبة قرب الحوض وظهور الصراصير بعد السفر؛ موضوع مشترك مع روائح المصارف](https://www.instagram.com/p/Dhb1ngniGUZ/)
+- [X — مكافحة الصراصير في الشارقة: ملاحظة الرطوبة والشقوق](https://x.com/i/status/2138148834085642317)
